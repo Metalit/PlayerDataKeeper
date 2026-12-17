@@ -5,11 +5,11 @@
             "name": "Launch Beat Saber",
             "type": "fb-lldb",
             "request": "launch",
-            "preLaunchTask": "Powershell Build and Copy",
+            "preLaunchTask": "QPM2 Build and Copy",
             "android": {
                 "application": {
                     "package": "com.beatgames.beatsaber",
-                    "activity": "com.unity3d.player.UnityPlayerActivity"
+                    "activity": "com.unity3d.player.UnityPlayerGameActivity"
                 },
                 "lldbConfig": {
                     "sourceMaps": [],
@@ -27,7 +27,7 @@
             "android": {
                 "application": {
                     "package": "com.beatgames.beatsaber",
-                    "activity": "com.unity3d.player.UnityPlayerActivity"
+                    "activity": "com.unity3d.player.UnityPlayerGameActivity"
                 },
                 "lldbConfig": {
                     "sourceMaps": [],

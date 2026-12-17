@@ -3,13 +3,13 @@
     {
       "defines": [
         "MOD_ID=\"datakeeper\"",
-        "VERSION=\"0.1.0\"",
+        "VERSION=\"0.2.8\"",
         "__GNUC__",
         "__aarch64__"
       ],
       "includePath": [
-        "${workspaceFolder}/extern/includes/libil2cpp/il2cpp/libil2cpp", 
-        "${workspaceFolder}/extern/includes/codegen/include", 
+        "${workspaceFolder}/extern/includes/libil2cpp/libil2cpp",
+        "${workspaceFolder}/extern/includes/bs-cordl",
         "${workspaceFolder}/extern/includes", 
         "${workspaceFolder}/include", 
         "${workspaceFolder}/shared", 

@@ -1,16 +1,17 @@
 {
   "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/main/QuestPatcher.QMod/Resources/qmod.schema.json",
-  "_QPVersion": "0.1.1",
-  "name": "${mod_name}",
+  "_QPVersion": "1.1.0",
+  "modloader": "Scotland2",
+  "name": "PlayerDataKeeper",
   "id": "${mod_id}",
   "author": "Metalit",
   "version": "${version}",
-  "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.3_30054",
+  "packageId": "${game_id}",
+  "packageVersion": "${game_version}",
   "description": "Preserves your player data (scores, controller offset, etc) between updates or any other time it might be lost",
   "dependencies": [],
   "modFiles": [
-    "${binary}"
+    "libdatakeeper.so"
   ],
   "libraryFiles": [],
   "fileCopies": []

@@ -11,7 +11,7 @@ qpm2 restore
 qpm2 qmod zip
 ```
 
-This builds `PlayerDataKeeper.qmod` for Beat Saber `1.47.0_38915`. Use `qpm2 s build` to build just the library.
+This builds `PlayerDataKeeper.qmod` for the Beat Saber version supplied by `bs-cordl`. Use `qpm2 s build` to build just the library.
 
 ## Credits
 

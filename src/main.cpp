@@ -2,7 +2,7 @@
 
 #include "config.hpp"
 #include "hooks.hpp"
-#include "scotland2/shared/modloader.h"
+#include "scotland2/modloader.h"
 
 #include "GlobalNamespace/BeatmapCharacteristic.hpp"
 #include "GlobalNamespace/BeatmapCharacteristicSO.hpp"

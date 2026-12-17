@@ -1,7 +1,7 @@
 #pragma once
 
-#include "paper2_scotland2/shared/logger.hpp"
-#include "scotland2/shared/loader.hpp"
+#include "paper2_scotland2/logger.hpp"
+#include "scotland2/loader.hpp"
 
 #include <regex>
 

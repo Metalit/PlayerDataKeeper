@@ -72,7 +72,7 @@
   },
   "devDependencies": {
     "mod-scripts": {
-      "versionRange": "^1.0.4",
+      "versionRange": "^1.1.0",
       "qmod": "none"
     },
     "scotland2": {

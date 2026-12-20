@@ -76,7 +76,7 @@
     },
     "devDependencies": {
       "mod-scripts": {
-        "versionRange": "^1.0.4",
+        "versionRange": "^1.1.0",
         "qmod": "none"
       },
       "scotland2": {
@@ -132,8 +132,8 @@
       "restoredEnv": {}
     },
     "mod-scripts": {
-      "restoredVersion": "1.0.4",
-      "qpkgChecksum": "aa6df48f2cdef33e615d2b778851c39ed37165bf230cae860b1ccbee57d799f4",
+      "restoredVersion": "1.1.0",
+      "qpkgChecksum": "123c20b38ea0b91c6edd8d41add2dccd3a4c3ef9683acd6fabd19b53be6fb525",
       "restoredBinaries": [],
       "restoredEnv": {}
     },

@@ -29,6 +29,7 @@ jobs:
       - name: Setup QPM2
         uses: Fernthedev/qpm-action@v2
         with:
+          cache: true
           version: ${{ inputs.release_ver }}
 
       - name: Build & Create QMOD

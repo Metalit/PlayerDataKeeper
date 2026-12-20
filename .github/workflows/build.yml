@@ -25,6 +25,8 @@ jobs:
 
       - name: Setup QPM2
         uses: Fernthedev/qpm-action@v2
+        with:
+          cache: true
 
       - name: Build & Create QMOD
         run: qpm2 qmod zip

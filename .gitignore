@@ -9,7 +9,6 @@
 extern/
 ndkpath.txt
 toolchain.json
-qpm.settings.json
 mod.json
 
 # Build outputs and artifacts

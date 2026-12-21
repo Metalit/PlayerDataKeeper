@@ -3,14 +3,12 @@ name: Publish
 on:
   workflow_dispatch:
     inputs:
-      release_ver:
-        description: "Version to release (v will be added to the tag)"
+      release_version:
+        description: "Semver version to release"
         required: true
-        type: string
-      release_msg:
+      release_message:
         description: "Message for release"
         required: true
-        type: string
 
 permissions:
   contents: write
@@ -29,22 +27,37 @@ jobs:
       - name: Setup QPM2
         uses: Fernthedev/qpm-action@v2
         with:
+          restore: true
+          resolve_ndk: true
           cache: true
-          version: ${{ inputs.release_ver }}
 
-      - name: Build & Create QMOD
+          version: ${{ inputs.release_version }}
+
+      - name: Build and create QMOD
         run: |
           qpm2 qmod zip
-          mv build/debug/libdatakeeper.so build/debug_libdatakeeper.so
 
-      - name: Create Release
+      - name: Get output names
+        id: names
+        run: |
+          pattern="*.qmod"
+          files=( $pattern )
+          echo QMOD="${files[0]}" >> $GITHUB_OUTPUT
+          cd build/debug
+          pattern="*.so"
+          files=( $pattern )
+          echo LIB="${files[0]}" >> $GITHUB_OUTPUT
+          mv ${files[0]} debug_${files[0]}
+
+      - name: Create release
         uses: softprops/action-gh-release@v3.0.5
         with:
-          name: ${{ inputs.release_msg }}
-          tag_name: "v${{ inputs.release_ver }}"
+          name: ${{ inputs.release_message }}
+          tag_name: v${{ inputs.release_version }}
           target_commitish: ${{ github.sha }}
-          fail_on_unmatched_files: true
+
           files: |
-            build/libdatakeeper.so
-            build/debug_libdatakeeper.so
-            PlayerDataKeeper.qmod
+            ${{ steps.names.outputs.QMOD }}
+            build/${{ steps.names.outputs.LIB }}
+            build/debug/*
+          fail_on_unmatched_files: true

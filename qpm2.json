@@ -4,6 +4,8 @@
   "version": "0.2.8",
   "additionalData": {
     "description": "Preserves Beat Saber player data across updates",
+    "author": "Metalit",
+    "license": "MIT",
     "url": "https://github.com/Metalit/PlayerDataKeeper"
   },
   "workspace": {
@@ -31,8 +33,7 @@
     "outBinaries": [
       "build/libdatakeeper.so"
     ],
-    "toolchainOut": "toolchain.json",
-    "cmake": true
+    "toolchainOut": "toolchain.json"
   },
   "qmod": {
     "id": "datakeeper",
@@ -44,7 +45,8 @@
     ],
     "includeFiles": []
   },
-  "dependencies": {
+  "dependencies": {},
+  "devDependencies": {
     "paper2_scotland2": {
       "versionRange": "^4.8.1",
       "qmod": "required"
@@ -68,9 +70,7 @@
     "config-utils": {
       "versionRange": "^3.2.0",
       "qmod": "none"
-    }
-  },
-  "devDependencies": {
+    },
     "mod-scripts": {
       "versionRange": "^1.1.0",
       "qmod": "none"

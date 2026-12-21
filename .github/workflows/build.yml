@@ -7,9 +7,11 @@ on:
       - "version*"
     paths-ignore:
       - "**.md"
+      - "**.yml"
       - ".clangd"
       - ".clang-format"
       - ".gitignore"
+      - "!.github/workflows/build.yml"
   pull_request:
 
 jobs:
@@ -26,28 +28,31 @@ jobs:
       - name: Setup QPM2
         uses: Fernthedev/qpm-action@v2
         with:
+          restore: true
+          resolve_ndk: true
           cache: true
 
-      - name: Build & Create QMOD
-        run: qpm2 qmod zip
+      - name: Build and create QMOD
+        run: |
+          qpm2 qmod zip
 
-      - name: Upload Artifact
+      - name: Get output names
+        id: names
+        run: |
+          pattern="*.qmod"
+          files=( $pattern )
+          echo QMOD="${files[0]}" >> $GITHUB_OUTPUT
+
+      - name: Upload debug artifact
         uses: actions/upload-artifact@v7
         with:
-          name: libdatakeeper.so
-          path: ./build/libdatakeeper.so
+          name: debug
+          path: ./build/debug/
           if-no-files-found: error
 
-      - name: Upload Debug Artifact
+      - name: Upload QMOD artifact
         uses: actions/upload-artifact@v7
         with:
-          name: debug_libdatakeeper.so
-          path: ./build/debug/libdatakeeper.so
-          if-no-files-found: error
-
-      - name: Upload QMOD Artifact
-        uses: actions/upload-artifact@v7
-        with:
-          name: PlayerDataKeeper.qmod
-          path: ./PlayerDataKeeper.qmod
+          name: ${{ steps.names.outputs.QMOD }}
+          path: ./${{ steps.names.outputs.QMOD }}
           if-no-files-found: error

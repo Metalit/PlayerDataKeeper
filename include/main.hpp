@@ -5,8 +5,8 @@
 
 #include <regex>
 
-#define BLACKLIST std::regex("tombstone_..|.*\\.tmp")
-#define LOCAL_FILES_DIR "no_backup"
+static std::regex const blacklist("tombstone_..|.*\\.tmp|.*\\.pdk");
+constexpr auto localFilesDir = "no_backup";
 
 constexpr auto logger = Paper::ConstLoggerContext(MOD_ID);
 

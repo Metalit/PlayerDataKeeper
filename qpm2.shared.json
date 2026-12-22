@@ -16,7 +16,9 @@
           "python ./extern/includes/mod-scripts/build.py $0:?"
         ],
         "copy": [
-          "python ./extern/includes/mod-scripts/cpy.py $0:?"
+          "qpm2 s build",
+          "python ./extern/includes/mod-scripts/cpy.py $0:?",
+          "qpm2 s restart"
         ],
         "debug": [
           "python ./extern/includes/mod-scripts/debug.py $0:?"

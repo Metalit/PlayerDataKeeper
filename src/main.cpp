@@ -261,7 +261,7 @@ static void RestoreFolder(fs::path const& backupFolder, fs::path& destFolder) {
             logger.warn("Missing backup folder {}", backupFolder);
             return;
         }
-        if (!fs::create_directories(destFolder)) {
+        if (!fs::is_directory(destFolder) && !fs::create_directories(destFolder)) {
             logger.error("Failed to create folder {}", destFolder);
             return;
         }

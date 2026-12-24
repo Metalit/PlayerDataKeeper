@@ -3,7 +3,7 @@
   "config": {
     "configVersion": "2.0.0",
     "id": "datakeeper",
-    "version": "0.2.8",
+    "version": "0.2.9",
     "additionalData": {
       "description": "Preserves Beat Saber player data across updates",
       "author": "Metalit",
@@ -51,36 +51,36 @@
     },
     "dependencies": {},
     "devDependencies": {
+      "config-utils": {
+        "versionRange": "^3.2.0",
+        "qmod": "none"
+      },
+      "reflectcpp": {
+        "versionRange": "^0.27.1",
+        "qmod": "required"
+      },
+      "paper2_scotland2": {
+        "versionRange": "^4.9.0",
+        "qmod": "required"
+      },
+      "scotland2": {
+        "versionRange": "^0.2.0",
+        "qmod": "none"
+      },
+      "flamingo": {
+        "versionRange": "^1.3.4",
+        "qmod": "required"
+      },
       "beatsaber-hook": {
-        "versionRange": "^10.0.0",
+        "versionRange": "^10.1.0",
         "qmod": "required"
       },
       "bs-cordl": {
         "versionRange": "^4700.0.0",
         "qmod": "none"
       },
-      "config-utils": {
-        "versionRange": "^3.2.0",
-        "qmod": "none"
-      },
-      "flamingo": {
-        "versionRange": "^1.3.3",
-        "qmod": "required"
-      },
       "mod-scripts": {
         "versionRange": "^1.1.0",
-        "qmod": "none"
-      },
-      "paper2_scotland2": {
-        "versionRange": "^4.8.1",
-        "qmod": "required"
-      },
-      "reflectcpp": {
-        "versionRange": "^0.27.1",
-        "qmod": "required"
-      },
-      "scotland2": {
-        "versionRange": "^0.1.10",
         "qmod": "none"
       }
     },
@@ -88,32 +88,17 @@
     "sharedDirectory": "shared"
   },
   "restoredDependencies": {
-    "beatsaber-hook": {
-      "restoredVersion": "10.0.0",
-      "qpkgChecksum": "8044cb3c1bac4959443e696d618f9974a2e42aecc4f5d663ec4c275b2d69b532",
+    "reflectcpp": {
+      "restoredVersion": "0.27.1",
+      "qpkgChecksum": "57472f1f3248042b2fd6afdd7dbe19a59f22612fa5e2c6c3f09d053edb27665b",
       "restoredBinaries": [
-        "build/libbeatsaber-hook.so"
+        "build/libreflectcpp.so"
       ],
       "restoredEnv": {}
     },
-    "bs-cordl": {
-      "restoredVersion": "4700.0.0",
-      "qpkgChecksum": "e232563822580a2a8d4ff6f665acfb5657ceaafc8c1641e12a4a6abd469f7e2a",
-      "restoredBinaries": [],
-      "restoredEnv": {
-        "QMOD_GAME_ID": "com.beatgames.beatsaber",
-        "QMOD_GAME_VERSION": "1.47.0_38915"
-      }
-    },
-    "config-utils": {
-      "restoredVersion": "3.2.0",
-      "qpkgChecksum": "750ea838a7d9e4b63898708510ec93e52cbda0fa7ba855e2d72d6c8b6353aee1",
-      "restoredBinaries": [],
-      "restoredEnv": {}
-    },
     "flamingo": {
-      "restoredVersion": "1.3.3",
-      "qpkgChecksum": "0e0e706fd3130af5930d04a264289c05ad3dde14d8a75d63de8b7d3e31f02eac",
+      "restoredVersion": "1.3.4",
+      "qpkgChecksum": "a80da814f2312fa9d92ee012adeaee0ef028dc6aba15abbe9553be5982d8b51b",
       "restoredBinaries": [
         "build/libflamingo.so"
       ],
@@ -125,10 +110,26 @@
       "restoredBinaries": [],
       "restoredEnv": {}
     },
+    "scotland2": {
+      "restoredVersion": "0.2.0",
+      "qpkgChecksum": "8beee8a6bda628d0aec930e28c8fbf5a826b2234338990c154d1e59beb53d1a9",
+      "restoredBinaries": [
+        "build/libsl2.so"
+      ],
+      "restoredEnv": {}
+    },
     "libil2cpp": {
       "restoredVersion": "39.0.1",
       "qpkgChecksum": "d842433f7b4674588bbb10cd269914390b2c2baa4d99e99d0cb2133e997305df",
       "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "paper2_scotland2": {
+      "restoredVersion": "4.9.0",
+      "qpkgChecksum": "89c71c75d4c1a000807d7201a7cae8f9e850e5e2ee721398db1e25e035df02fc",
+      "restoredBinaries": [
+        "build/arm64-v8a/libpaper2_scotland2.so"
+      ],
       "restoredEnv": {}
     },
     "mod-scripts": {
@@ -137,28 +138,27 @@
       "restoredBinaries": [],
       "restoredEnv": {}
     },
-    "paper2_scotland2": {
-      "restoredVersion": "4.8.1",
-      "qpkgChecksum": "da6439e3f0f09384cdcf95ee5329ad990ae8d0f96b0e661b093231a955b21f75",
+    "bs-cordl": {
+      "restoredVersion": "4700.0.0",
+      "qpkgChecksum": "e232563822580a2a8d4ff6f665acfb5657ceaafc8c1641e12a4a6abd469f7e2a",
+      "restoredBinaries": [],
+      "restoredEnv": {
+        "QMOD_GAME_VERSION": "1.47.0_38915",
+        "QMOD_GAME_ID": "com.beatgames.beatsaber"
+      }
+    },
+    "beatsaber-hook": {
+      "restoredVersion": "10.1.0",
+      "qpkgChecksum": "cbd28dda50ad6eee2eb8efdb7e403e03cef36c911841bffbee158b88abb021e2",
       "restoredBinaries": [
-        "build/arm64-v8a/libpaper2_scotland2.so"
+        "build/libbeatsaber-hook.so"
       ],
       "restoredEnv": {}
     },
-    "reflectcpp": {
-      "restoredVersion": "0.27.1",
-      "qpkgChecksum": "57472f1f3248042b2fd6afdd7dbe19a59f22612fa5e2c6c3f09d053edb27665b",
-      "restoredBinaries": [
-        "build/libreflectcpp.so"
-      ],
-      "restoredEnv": {}
-    },
-    "scotland2": {
-      "restoredVersion": "0.1.10",
-      "qpkgChecksum": "3588cd163e5cf7c6dd00e2a09d314fe0fd91f1224c47c27d79a5a7ba636804dd",
-      "restoredBinaries": [
-        "build/libsl2.so"
-      ],
+    "config-utils": {
+      "restoredVersion": "3.2.0",
+      "qpkgChecksum": "750ea838a7d9e4b63898708510ec93e52cbda0fa7ba855e2d72d6c8b6353aee1",
+      "restoredBinaries": [],
       "restoredEnv": {}
     }
   },

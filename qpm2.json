@@ -1,7 +1,7 @@
 {
   "configVersion": "2.0.0",
   "id": "datakeeper",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "additionalData": {
     "description": "Preserves Beat Saber player data across updates",
     "author": "Metalit",
@@ -50,15 +50,15 @@
   "dependencies": {},
   "devDependencies": {
     "paper2_scotland2": {
-      "versionRange": "^4.8.1",
+      "versionRange": "^4.9.0",
       "qmod": "required"
     },
     "flamingo": {
-      "versionRange": "^1.3.3",
+      "versionRange": "^1.3.4",
       "qmod": "required"
     },
     "beatsaber-hook": {
-      "versionRange": "^10.0.0",
+      "versionRange": "^10.1.0",
       "qmod": "required"
     },
     "bs-cordl": {
@@ -78,7 +78,7 @@
       "qmod": "none"
     },
     "scotland2": {
-      "versionRange": "^0.1.10",
+      "versionRange": "^0.2.0",
       "qmod": "none"
     }
   },
